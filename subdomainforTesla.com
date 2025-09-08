@@ -1,0 +1,10 @@
+http://itanswers.tesla.com
+https://ams13-gpgw1.tesla.com
+https://dal11-gpgw1.tesla.com
+https://hnd13-gpgw1.tesla.com
+https://iad05-gpgw1.tesla.com
+https://lax32-gpgw1.tesla.com
+https://sin05-gpgw1.tesla.com
+https://tesla.com
+https://www.tesla.com
+http://xmail.tesla.com
